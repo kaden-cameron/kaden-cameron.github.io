@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Eleven days in Brazil | Kaden Cameron</title>
+  <meta name="description" content="Kaden Cameron's ePortfolio from UF in Brazil: eleven days in São Paulo and Rio de Janeiro, building with local students at an AI hackathon.">
+  <meta name="theme-color" content="#f5f7f5">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&family=Public+Sans:ital,wght@0,400;0,600;1,400&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+
+  <header class="top wrap">
+    <a class="name" href="#top">Kaden Cameron</a>
+    <nav aria-label="Main">
+      <a href="#about">About me</a>
+      <a href="#project">Project</a>
+      <a href="#moments">Moments</a>
+      <a href="#reflections">Reflections</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="wrap hero-text">
+        <h1>Eleven days in&nbsp;Brazil</h1>
+        <div>
+          <p>I went to São Paulo and Rio de Janeiro to work with local students on real problems in the Perus community. This is what I saw, built and learned.</p>
+          <p class="when">December 13–23, 2026</p>
+        </div>
+      </div>
+      <!-- São Paulo's sidewalk tiles meet Rio's wave pavement -->
+      <svg class="pavement" role="img" aria-label="Sidewalk pattern: São Paulo's geometric tiles turning into Rio de Janeiro's black and white waves">
+        <defs>
+          <pattern id="tiles" width="192" height="96" patternUnits="userSpaceOnUse">
+            <path class="stone" d="M0 0h192v96H0z"/>
+            <path class="ink" d="M0 0h48v48H0zM48 0l48 48H48zM96 48h48v48H96zM96 48L48 48l48 48zM144 48V0l48 48zM144 48l48 48h-48zM0 96l48-48v48z"/>
+          </pattern>
+          <pattern id="waves" width="240" height="96" patternUnits="userSpaceOnUse">
+            <path class="stone" d="M0 0h240v96H0z"/>
+            <path class="ink" d="M0 0C60 0 60 48 120 48S180 0 240 0V48C180 48 180 96 120 96S60 48 0 48Z"/>
+          </pattern>
+        </defs>
+        <rect width="100%" height="100%" fill="url(#waves)"/>
+        <svg x="50%" overflow="visible">
+          <path fill="url(#tiles)" d="M-2880 0H96V48H48V96H96V144H0V192H96V240H48V288H-2880Z"/>
+        </svg>
+      </svg>
+      <div class="wrap places" aria-hidden="true"><span>São Paulo</span><span>Rio de Janeiro</span></div>
+    </section>
+
+    <section class="wrap split" id="about">
+      <div>
+        <h2>About me</h2>
+        <figure class="portrait"><a href="photos/kaden-steps.jpg"><img src="photos/kaden-steps.jpg" width="1189" height="1400" alt="Kaden sitting on brightly tiled steps with both hands raised, smiling" loading="lazy"></a><figcaption>On the Selarón Steps in Rio</figcaption></figure>
+      </div>
+      <div class="prose">
+        <p class="lead">I’m Kaden, an Electrical Engineering student at the University of Florida, graduating in May 2029. I want to work in the power field.</p>
+        <p>At UF, I design circuit boards on the lighting team for SolarGators, our student-built solar race car. I’m also Pre-Professional Director for the Gator Chapter of the National Society of Black Engineers, where I help first-year students with resumes, mock interviews and finding internships.</p>
+        <p>I chose this program because I wanted to use the skills I learn in class to solve problems for people in the real world.</p>
+        <p><a class="button" href="https://www.linkedin.com/in/kaden-cameron">Connect with me on LinkedIn</a></p>
+
+        <h3>The program</h3>
+        <p><strong>UF in Brazil: Developing Innovative Housing Solutions with AI, Winter 2027</strong></p>
+        <p>We took part in the inaugural UF in Brazil AI Hackathon. In teams with local Brazilian students, we built solutions to issues facing the Perus community in northern São Paulo.</p>
+      </div>
+    </section>
+
+    <section class="wrap split project" id="project">
+      <h2>What we built: <span lang="pt-BR">Lê Aí</span></h2>
+      <div class="prose">
+        <figure class="win"><a href="photos/hackathon-winners.jpg"><img src="photos/hackathon-winners.jpg" width="1400" height="788" alt="The four members of Team K-MAP holding prize bags beside a screen that reads Congratulations, Team KMAP" loading="lazy"></a><figcaption>Team K-MAP, winners of the UF in Brazil AI Hackathon</figcaption></figure>
+        <p class="lead">Our team won the hackathon with Lê Aí, an app that helps people in Perus understand their rights. You take a photo of a contract, bill or notice, and it explains the document in plain Portuguese or English.</p>
+        <p>It points out which parts deserve a careful look, what they could cost, which official sources apply and where to get free help. When you can’t read a contract, your home can be at risk.</p>
+        <p>We didn’t want it to simply be an AI chatbot wrapper. AI reads the document and explains the result, but in between, our own code checks the facts, compares them with official sources and does the math.</p>
+        <p>I built the frontend: the camera and upload button, the loading screen, the results page, and how the app looks and feels on a phone. My Team K-MAP teammates were Paulo on AI, Maya on data and laws, and Alex on the backend and demo.</p>
+        <p>Lê Aí is a prototype. It offers orientation, not legal advice, and a legal professional still needs to review it before public use.</p>
+        <p><a class="button" href="https://leai-tau.vercel.app">Visit Lê Aí</a></p>
+      </div>
+    </section>
+
+    <section class="sea" id="moments">
+      <div class="wrap">
+        <h2>Moments I’ll keep</h2>
+        <article>
+          <h3>Ice cream with a DJ in Perus</h3>
+          <p>We sat down with a local DJ who specializes in Brazilian funk, and he told us about the everyday problems in his neighborhood. What I remember most is that he bought us ice cream.</p>
+        </article>
+        <article>
+          <h3>Learning capoeira together</h3>
+          <p>I learned the basics of capoeira with the rest of the group.</p>
+        </article>
+        <article>
+          <h3>Juggling a ball on Ipanema Beach</h3>
+          <p>We played soccer on the sand with friends and locals. That’s where I learned how to juggle a soccer ball.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap" id="reflections">
+      <h2>Reflections</h2>
+      <p class="intro">Adapted from what I wrote during the trip.</p>
+
+      <article class="split">
+        <h3>Meeting our teammates</h3>
+        <div class="prose">
+          <p class="lead">I was worried that the Brazilian students would be somewhat closed off or reserved. They were so receptive and welcoming to us.</p>
+          <p>It helped greatly with bringing them into our teams. It got even better when we had lunch together. We learned more about how they live, and they learned more about how we live.</p>
+          <p>After lunch, visiting the coding school 42 was a very unique experience. I had never heard of a way of learning like this, but I understood it better when Tauan told us about the Brazilian education system and how it works overall. That gave me a much better understanding of why the program exists and how it benefits Brazil as a whole.</p>
+        </div>
+      </article>
+
+      <article class="split">
+        <h3>A day in Recanto dos Humildes</h3>
+        <div class="prose">
+          <p class="lead">The power was perfectly fine while we were there. Without our interview, we would never have known how often it goes out.</p>
+          <p>I experienced many acts of kindness that made me feel welcomed and accepted by the community. We started with a warm welcome and a brief lecture on its history, which made me realize some similarities and differences with communities we have in the United States.</p>
+          <details>
+            <summary>Keep reading about the day</summary>
+            <p>Then we attended a Jongo lesson. I am not typically a dancer, but it was a fun and easy dance to perform. Watching the dance and the drums was eye-opening. Between the respect for the drums and the song lyrics, it showed how much the ceremony meant to them.</p>
+            <p>Afterward we went into the surrounding neighborhood to meet locals and conduct our interviews. Ours was with a local DJ. He told us the power often goes out from storms or even just strong winds. Residents sometimes put up solar panels for moments like these. An outsider or an AI would often miss this.</p>
+            <p>We also talked about how important it is for residents to know their rights. This is where technology could help. Something that educates residents on their rights could help them in all kinds of situations.</p>
+            <p>The interview would not have been possible without our Brazilian teammate Paulo, who did all of the translating. One thing the DJ made clear was that the people in this community are not bad people. They are just in unfortunate situations. As designers, we aim to strengthen the community’s identity by putting the power in people’s hands.</p>
+          </details>
+        </div>
+      </article>
+
+      <article class="split">
+        <h3>What the hackathon changed</h3>
+        <div class="prose">
+          <p class="lead">This hackathon taught me that I am capable of designing solutions beyond my own technical knowledge.</p>
+          <p>When building is this fast, the hardest part is coming up with a good idea. Most of our thinking went there, and it is probably the last fully human part of the process. I also overcame one of my fears on this trip: public speaking.</p>
+          <details>
+            <summary>Keep reading about AI and my career</summary>
+            <p>I changed my opinion on whether computers think. At first I agreed with my group that they could not, because AI models are trained on existing data. Then I worked with Cursor for the first time and saw how these tools can form their own ideas and roadmaps. They expanded on our ideas and made the project more complete.</p>
+            <p>Working beside AI also made me realize that I am smarter than I think. Many ideas I already had were then recommended by the AI as well.</p>
+            <p>Still, the idea and the execution are what are actually yours. When the groups presented, each had a unique idea that AI most likely wouldn’t have come up with on its own, but all of them were enhanced by AI tools.</p>
+            <p>I believe a career in electrical engineering will be enhanced by AI and not replaced by it. I want to go into the power field, and I think most people would like their electricity to be designed and controlled by humans. I will choose to become excellent at networking and speaking, as this is something I can always have over AI.</p>
+          </details>
+        </div>
+      </article>
+    </section>
+
+    <section class="quote">
+      <figure class="wrap">
+        <blockquote><p>Focus on plans instead of dreams, because plans are grounded in reality.</p></blockquote>
+        <figcaption>
+          <p><strong>Professor Edson Ito, São Paulo</strong> (paraphrased)</p>
+          <p>He told us this just as our teams needed to plan our hackathon projects.</p>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section class="wrap" id="gallery">
+      <h2>Photo gallery</h2>
+      <div class="photos">
+        <figure><a href="photos/sao-paulo-skyline.jpg"><img src="photos/sao-paulo-skyline.jpg" width="1050" height="1400" alt="View over red tile roofs and towers, with a mural of a woman with a braid on one building" loading="lazy"></a><figcaption>São Paulo from above</figcaption></figure>
+        <figure><a href="photos/team-planning.jpg"><img src="photos/team-planning.jpg" width="1400" height="1050" alt="Four teammates talking around a table with laptops" loading="lazy"></a><figcaption>Planning our project</figcaption></figure>
+        <figure><a href="photos/perus-hillside.jpg"><img src="photos/perus-hillside.jpg" width="1050" height="1400" alt="Colorful homes covering a hillside under heavy clouds" loading="lazy"></a><figcaption>Hillside homes in São Paulo</figcaption></figure>
+        <figure><a href="photos/team-in-perus.jpg"><img src="photos/team-in-perus.jpg" width="1134" height="1400" alt="Five people standing arm in arm on a neighborhood street" loading="lazy"></a><figcaption>Out in the Perus community</figcaption></figure>
+        <figure><a href="photos/team-laptop.jpg"><img src="photos/team-laptop.jpg" width="1400" height="1050" alt="Four teammates looking at one laptop screen" loading="lazy"></a><figcaption>Building Lê Aí together</figcaption></figure>
+        <figure><a href="photos/ipanema-beach.jpg"><img src="photos/ipanema-beach.jpg" width="1400" height="1050" alt="A crowded beach curving toward the city, with people playing ball near the water" loading="lazy"></a><figcaption>Ipanema Beach</figcaption></figure>
+        <figure><a href="photos/rio-sunrise.jpg"><img src="photos/rio-sunrise.jpg" width="1400" height="1050" alt="Orange sun low over the ocean, with paddlers on the water" loading="lazy"></a><figcaption>Sunrise over the water in Rio</figcaption></figure>
+        <figure><a href="photos/rio-flags.jpg"><img src="photos/rio-flags.jpg" width="1050" height="1400" alt="A string of flags above hillside homes with the ocean behind" loading="lazy"></a><figcaption>Flags over a hillside community in Rio</figcaption></figure>
+        <figure><a href="photos/rio-from-above.jpg"><img src="photos/rio-from-above.jpg" width="1400" height="1050" alt="Rio seen from a mountain, with the lagoon, the city and the ocean" loading="lazy"></a><figcaption>Rio from above</figcaption></figure>
+        <figure><a href="photos/rio-library.jpg"><img src="photos/rio-library.jpg" width="1400" height="1050" alt="Ornate library with three levels of carved, book-filled shelves" loading="lazy"></a><figcaption>The Royal Portuguese Reading Room, Rio</figcaption></figure>
+        <figure><a href="photos/rio-mural.jpg"><img src="photos/rio-mural.jpg" width="1050" height="1400" alt="A building-high mural of a dancer in a white dress" loading="lazy"></a><figcaption>Mural of dancer Mercedes Baptista, Rio</figcaption></figure>
+        <figure><a href="photos/rio-rooftop.jpg"><img src="photos/rio-rooftop.jpg" width="1400" height="1050" alt="Rooftops, hillside homes and red flowers under a blue sky" loading="lazy"></a><figcaption>A rooftop view in Rio</figcaption></figure>
+        <figure><a href="photos/plane-window.jpg"><img src="photos/plane-window.jpg" width="1050" height="1400" alt="Airplane wing above jagged mountains and clouds" loading="lazy"></a><figcaption>Mountains from the plane</figcaption></figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="sea" id="contact">
+    <div class="wrap split">
+      <h2>Get in touch</h2>
+      <ul>
+        <li><a href="https://www.linkedin.com/in/kaden-cameron">LinkedIn</a></li>
+        <li><a href="mailto:kadencharlescameron@gmail.com">kadencharlescameron@gmail.com</a></li>
+        <li><a href="https://github.com/kaden-cameron">GitHub</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
